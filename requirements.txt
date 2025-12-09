@@ -1,0 +1,13 @@
+# Audio Transcription Dependencies
+# Install with: pip install -r requirements.txt
+
+# OpenAI API client
+openai>=1.0.0
+
+# Audio processing
+pydub>=0.25.1
+
+# Note: pydub requires ffmpeg to be installed on your system
+# macOS: brew install ffmpeg
+# Ubuntu/Debian: sudo apt-get install ffmpeg
+# Windows: Download from https://ffmpeg.org/download.html
